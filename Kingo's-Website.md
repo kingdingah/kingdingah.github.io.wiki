@@ -1,4 +1,3 @@
-# Kingo's Website
 My personal site for advertising my skills, my contacts and myself.
 ## About
 Information about myself, my education history and my various interests and influences
